@@ -1,0 +1,14 @@
+name: Check Pill
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  macos:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: xcrun swift-format lint --strict -r Sources Brand/Render.swift
+      - run: ./build.sh
+      - run: ./Scripts/package.sh

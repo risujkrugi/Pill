@@ -1,0 +1,28 @@
+# Local builds and macOS metadata
+.build/
+*.dmg
+*.o
+*.xcresult/
+.swiftpm/
+DerivedData/
+*.app/
+*.dSYM/
+*.zip
+*.log
+.DS_Store
+._*
+xcuserdata/
+
+# Local configuration and signing material
+.env
+.env.*
+env.local
+*.p12
+*.p8
+*.pem
+*.key
+*.provisionprofile
+
+# Local playback data
+listening_history_v*.json
+pinned_v*.json

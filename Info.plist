@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>Pill</string>
+	<key>CFBundleExecutable</key>
+	<string>Pill</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>ge.risujkrugi.Pill</string>
+	<key>CFBundleName</key>
+	<string>Pill</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>2.5.2</string>
+	<key>CFBundleVersion</key>
+	<string>50</string>
+	<key>PillGitHubRepo</key>
+	<string>risujkrugi/Pill</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Pill использует звук Spotify для эффектов плеера и передачи в окно Pill Stream. Звук не сохраняется.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Управление воспроизведением, громкостью и треками в приложении Spotify.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+</dict>
+</plist>
